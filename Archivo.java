@@ -7,6 +7,6 @@ public class Archivo {
     }
 
     public void saludo() {
-        System.out.println("Hola desde el método saludo");
+        System.out.println("hi, dame un que ");
     }
 }
